@@ -1,7 +1,7 @@
 # Quantum Classification Case Study:<br>QNN and VQC in Qiskit 
 
 - **Author:** Jacob Cybulski ([website](https://jacobcybulski.com/))
-- **Aims:** *This mini-workshop focuses on quantum classification. A case study of quantum model creation and scoring will be presented using a QNN and VQC in Qiskit, and relying on the Banknote Authentication dataset.*
+- **Aims:** *This mini-workshop focuses on quantum classification. A case study of quantum model creation and scoring are presented using a QNN, VQC and kernel methods in Qiskit, and relying on the Banknote Authentication and Swiss Roll datasets.*
 - **Datasets:**
   - from ucimlrepo import fetch_ucirepo (_**banknote authentication**_)
   - from sklearn.datasets import _**make_swiss_roll**_
@@ -14,9 +14,10 @@
 - legacy: previous versions of files
 - plots: a collection of saved plots
 - slides: PDF of workshop slides
-- utils: utilitoes 
+- utils: utilities 
   
-### Important notebooks
+### Important demonstration notebooks
+*Experiment with: circuit changes (the number of layers, entanglement pattern, training parameters, etc.), training epochs, optimisers and their learning parameters, selection of loss function. The more advanced tasks could include changes to: the number of qubits (how?), interpretations of measurement results, changing the decision treshold, etc. Observe the impact of your changes on training and test performance (cost and accuracy).*
 - tute_build_simple_qnn_vX_x.ipynb:<br>creates a sample QNN model
 - tute_class_qnn_vX_x_bank_run_epNNN_OPT.ipynb:<br>
   trains and tests a QNN on Bank Authentication data, with OPT optimiser over NNN epochs.
