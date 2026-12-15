@@ -36,7 +36,7 @@
   Plots very flexible performance charts
 
 ### Installation instructions
-- I have included only installation for Linux (see "installation" folder.
+- I have included only installation for Linux (see "installation" folder).
 - However, if you are on Windows or MacOS and a Python user then<br>
   instructions are very much generic for you.
 - If you use Anaconda or Miniconda the instructions are there.
