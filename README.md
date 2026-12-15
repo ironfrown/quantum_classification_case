@@ -11,6 +11,7 @@
   - v1.2 (Dec 14, 2026): Released QNN, QVC and SVM cases
 
 ### Folders
+- installation: a guide for Linux installation
 - legacy: previous versions of files
 - plots: a collection of saved plots
 - slides: PDF of workshop slides
@@ -34,7 +35,14 @@
 - utils/performance_plots.py:<br>
   Plots very flexible performance charts
 
-### Qiskit version
+### Installation instructions
+- I have included only installation for Linux (see "installation" folder.
+- However, if you are on Windows or MacOS and a Python user then<br>
+  instructions are very much generic for you.
+- If you use Anaconda or Miniconda the instructions are there.
+- If you use a "venv" Python virtual environment then you already know.
+
+### Qiskit versions
 - qiskit 2.6.2
 - qiskit-aer 0.18.4
 - qiskit-ibm-runtime 0.52.1
