@@ -17,7 +17,7 @@
 - utils: utilities 
   
 ### Important demonstration notebooks
-*Experiment with: circuit changes (the number of layers, entanglement pattern, training parameters, etc.), training epochs, optimisers and their learning parameters, selection of loss function. The more advanced tasks could include changes to: the number of qubits (how?), interpretations of measurement results, changing the decision treshold, etc. Observe the impact of your changes on training and test performance (cost and accuracy).*
+*Experiment with: circuit changes (the number of layers, entanglement pattern, training parameters, etc.), training epochs, optimisers and their learning parameters, selection of loss function. The more advanced tasks could include changes to: encoding type (e.g. angle encoding), the number of qubits (how?), interpretations of measurement results, changing the decision treshold, etc. Observe the impact of your changes on training and test performance (cost and accuracy).*
 - tute_build_simple_qnn_vX_x.ipynb:<br>creates a sample QNN model
 - tute_class_qnn_vX_x_bank_run_epNNN_OPT.ipynb:<br>
   trains and tests a QNN on Bank Authentication data, with OPT optimiser over NNN epochs.
